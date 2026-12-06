@@ -2,8 +2,8 @@
   "asset": "USDT",
   "fiat": "EGP",
   "side": "BUY",
-  "egpPerUsdt": 55.75,
-  "quotedAt": "2026-12-06T17:00:11.608Z",
+  "egpPerUsdt": 55.87,
+  "quotedAt": "2026-12-06T17:05:08.596Z",
   "source": "Binance P2P BUY USDT/EGP",
   "sampleSize": null
 }
